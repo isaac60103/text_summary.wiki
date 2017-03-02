@@ -1,15 +1,17 @@
-### Open Source Survey
+# Open Source Survey
 
-
-[Sentence Convolution Code in Torch](https://github.com/harvardnlp/sent-conv-torch)
-[Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow)
-[Generating News Headlines with Recurrent Neural](https://github.com/udibr/headlines)
-
-## HarvardNLP Team Publications
+### HarvardNLP Team Publications
 Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 [Abstractive Sentence Summarization with Attentive Recurrent Neural Networks](https://github.com/harvardnlp/NAMAS)
 [Sequence-to-Sequence Learning with Attentional Neural Networks](https://github.com/harvardnlp/seq2seq-attn)
 
-## Yoonkim Publications
+### Yoonkim Publications
 [Convolutional Neural Networks for Sentence Classification](https://github.com/yoonkim/CNN_sentence)
 [LSTM language model with CNN over characters](https://github.com/yoonkim/lstm-char-cnn)
+
+### Tensorflow Implementation
+[Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow)
+
+### Others
+[Sentence Convolution Code in Torch](https://github.com/harvardnlp/sent-conv-torch)
+[Generating News Headlines with Recurrent Neural](https://github.com/udibr/headlines)
