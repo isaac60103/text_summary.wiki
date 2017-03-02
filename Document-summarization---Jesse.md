@@ -17,6 +17,8 @@ Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 ### Tensorflow Implementation
 [Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow)
 
+[Teaching Machines to Read and Comprehend](https://github.com/thomasmesnard/DeepMind-Teaching-Machines-to-Read-and-Comprehend)
+
 ### Others
 
 [Generating News Headlines with Recurrent Neural](https://github.com/udibr/headlines)
