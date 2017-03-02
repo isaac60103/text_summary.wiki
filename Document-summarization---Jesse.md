@@ -7,6 +7,8 @@ Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 
 [Sequence-to-Sequence Learning with Attentional Neural Networks](https://github.com/harvardnlp/seq2seq-attn)
 
+[Sentence Convolution Code in Torch](https://github.com/harvardnlp/sent-conv-torch)
+
 ### Yoonkim Publications
 [Convolutional Neural Networks for Sentence Classification](https://github.com/yoonkim/CNN_sentence)
 
@@ -16,6 +18,5 @@ Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 [Implementing a CNN for Text Classification in TensorFlow](http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow)
 
 ### Others
-[Sentence Convolution Code in Torch](https://github.com/harvardnlp/sent-conv-torch)
 
 [Generating News Headlines with Recurrent Neural](https://github.com/udibr/headlines)
