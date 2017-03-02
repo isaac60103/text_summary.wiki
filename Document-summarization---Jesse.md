@@ -1,6 +1,6 @@
 # Open Source Survey
 
-### HarvardNLP Team Publications
+### Harvard NLP Team Publications
 Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 
 [Abstractive Sentence Summarization with Attentive Recurrent Neural Networks](https://github.com/harvardnlp/NAMAS)
