@@ -2,11 +2,14 @@
 
 ### HarvardNLP Team Publications
 Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
+
 [Abstractive Sentence Summarization with Attentive Recurrent Neural Networks](https://github.com/harvardnlp/NAMAS)
+
 [Sequence-to-Sequence Learning with Attentional Neural Networks](https://github.com/harvardnlp/seq2seq-attn)
 
 ### Yoonkim Publications
 [Convolutional Neural Networks for Sentence Classification](https://github.com/yoonkim/CNN_sentence)
+
 [LSTM language model with CNN over characters](https://github.com/yoonkim/lstm-char-cnn)
 
 ### Tensorflow Implementation
@@ -14,4 +17,5 @@ Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 
 ### Others
 [Sentence Convolution Code in Torch](https://github.com/harvardnlp/sent-conv-torch)
+
 [Generating News Headlines with Recurrent Neural](https://github.com/udibr/headlines)
