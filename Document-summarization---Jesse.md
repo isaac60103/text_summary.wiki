@@ -22,3 +22,6 @@ Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 ### Others
 
 [Generating News Headlines with Recurrent Neural](https://github.com/udibr/headlines)
+
+[DeepMind Attentive Reader](https://github.com/caglar/Attentive_reader)
+
