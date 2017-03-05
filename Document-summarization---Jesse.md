@@ -12,6 +12,8 @@ Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 ### Yoonkim Publications
 [Convolutional Neural Networks for Sentence Classification](https://github.com/yoonkim/CNN_sentence)
 
+^^^ Only classified pos/neg comments in document
+
 [LSTM language model with CNN over characters](https://github.com/yoonkim/lstm-char-cnn)
 
 ### Tensorflow Implementation
