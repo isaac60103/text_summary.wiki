@@ -27,3 +27,5 @@ Github: [http://harvardnlp.github.io/code/](http://harvardnlp.github.io/code/)
 
 [DeepMind Attentive Reader](https://github.com/caglar/Attentive_reader)
 
+[Word2Vec with pre-trained model](https://github.com/3Top/word2vec-api)
+
